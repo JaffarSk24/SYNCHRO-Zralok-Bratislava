@@ -53,11 +53,13 @@ const locationsSk: Record<string, { flag: string; label: string }> = {
   Slovensko: { flag: "🇸🇰", label: "Slovensko" },
   Maďarsko: { flag: "🇭🇺", label: "Maďarsko" },
   Česko: { flag: "🇨🇿", label: "Česko" },
+  Chorvátsko: { flag: "🇭🇷", label: "Chorvátsko" },
 };
 const locationsEn: Record<string, { flag: string; label: string }> = {
   Slovensko: { flag: "🇸🇰", label: "Slovakia" },
   Maďarsko: { flag: "🇭🇺", label: "Hungary" },
   Česko: { flag: "🇨🇿", label: "Czechia" },
+  Chorvátsko: { flag: "🇭🇷", label: "Croatia" },
 };
 export const locations = en ? locationsEn : locationsSk;
 
@@ -75,7 +77,7 @@ const dict = {
       eyebrow: "O klube",
       h2: "Plávanie, gymnastika, tanec a&nbsp;hudba v&nbsp;jednom",
       p1: "Synchronizované plávanie je viac než šport – je to elegancia, sila a tímová súhra v jednom. Dievčatá sa učia ovládať svoje telo vo vode, vnímať hudbu, spolupracovať a budovať vzájomnú dôveru – hodnoty, ktoré využijú nielen v športe, ale aj v živote.",
-      startInfo: "Začať s nami môžu dievčatá už od 5 rokov – od úplných začiatočníčok až po pretekárky reprezentujúce klub v zahraničí.",
+      startInfo: "Začať s nami môžu dievčatá už od 5 rokov – od úplných začiatočníčok až po pretekárky, ktoré reprezentujú klub v zahraničí a prebojovali sa do juniorskej reprezentácie Slovenska.",
       disciplinesH: "Disciplíny, v ktorých súťažíme",
       note: "Synchronizované (artistické) plávanie rozvíja silu, ohybnosť, hudobné cítenie aj tímovú spoluprácu – a&nbsp;predovšetkým prináša deťom radosť z&nbsp;vody.",
     },
@@ -166,7 +168,7 @@ const dict = {
       eyebrow: "About the club",
       h2: "Swimming, gymnastics, dance and&nbsp;music in&nbsp;one",
       p1: "Synchronised swimming is more than a sport – it is elegance, strength and teamwork in one. The girls learn to control their body in the water, feel the music, cooperate and build mutual trust – values they will use not only in sport, but also in life.",
-      startInfo: "Girls can start with us from the age of 5 – from complete beginners to athletes representing the club abroad.",
+      startInfo: "Girls can start with us from the age of 5 – from complete beginners to athletes who represent the club abroad and have made it into the Slovak junior national team.",
       disciplinesH: "Disciplines we compete in",
       note: "Synchronised (artistic) swimming develops strength, flexibility, a feel for music and teamwork – and above all it brings children joy from the water.",
     },

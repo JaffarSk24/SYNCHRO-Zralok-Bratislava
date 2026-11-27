@@ -17,7 +17,7 @@ ${club.intro}
 
 - [About the club](${SITE_URL}/#o-klube): What artistic swimming is, age categories U8–U15, disciplines
 - [Achievements](${SITE_URL}/#tituly): Medal tally — ${ct.gold} gold, ${ct.silver} silver, ${ct.bronze} bronze
-- [Competitions](${SITE_URL}/#sutaze): Results from the 2025/26 season
+- [Competitions](${SITE_URL}/#sutaze): Results from all seasons since 2023
 - [Summer camps](${SITE_URL}/#kempy): ${camp.title}, Devínska Nová Ves, July–August 2026, ${camp.price}${camp.priceNote}
 - [Gallery](${SITE_URL}/#galeria): Photos from training and competitions
 - [FAQ](${SITE_URL}/#faq): Age, swimming ability, training, joining, camps, funding
@@ -32,7 +32,7 @@ ${club.intro}
 - Location: Bratislava, Devínska Nová Ves, Slovakia
 - Instagram: ${club.instagramHandle}
 - Head coach: Martina Nela (@martina.nela)
-- 2025/26 season: ${ct.total} medals in total
+- All seasons since 2023: ${ct.total} medals in total
 - Site language: English — Slovak version at ${ALT_URL}
 `
     : `# ${club.name}
@@ -45,7 +45,7 @@ ${club.intro}
 
 - [O klube](${SITE_URL}/#o-klube): Čo je synchronizované plávanie, vekové kategórie U8–U15, disciplíny
 - [Naše tituly](${SITE_URL}/#tituly): Medailová bilancia — ${ct.gold} zlatých, ${ct.silver} strieborných, ${ct.bronze} bronzových
-- [Súťaže](${SITE_URL}/#sutaze): Výsledky zo sezóny 2025/26
+- [Súťaže](${SITE_URL}/#sutaze): Výsledky zo všetkých sezón od roku 2023
 - [Letné kempy](${SITE_URL}/#kempy): ${camp.title}, Devínska Nová Ves, júl–august 2026, ${camp.price}${camp.priceNote}
 - [Galéria](${SITE_URL}/#galeria): Fotky z tréningov a súťaží
 - [Časté otázky](${SITE_URL}/#faq): Vek, plávanie, tréningy, prihlásenie, kempy, financovanie
@@ -60,7 +60,7 @@ ${club.intro}
 - Lokalita: Bratislava, Devínska Nová Ves, Slovensko
 - Instagram: ${club.instagramHandle}
 - Hlavný tréner: Martina Nela (@martina.nela)
-- Sezóna 2025/26: ${ct.total} medailí celkom
+- Všetky sezóny od roku 2023: ${ct.total} medailí celkom
 - Jazyk webu: slovenčina — anglická verzia na ${ALT_URL}
 `;
   return new Response(body, {

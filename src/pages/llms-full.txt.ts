@@ -83,7 +83,7 @@ ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 
 ${comps}
 
-Competitions take place in Slovakia 🇸🇰, Hungary 🇭🇺 and Czechia 🇨🇿.
+Competitions take place in Slovakia 🇸🇰, Hungary 🇭🇺, Czechia 🇨🇿 and Croatia 🇭🇷.
 
 ## Summer camps 2026 — ${camp.title}
 
@@ -149,7 +149,7 @@ ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 
 ${comps}
 
-Súťaží sa na Slovensku 🇸🇰, v Maďarsku 🇭🇺 a v Česku 🇨🇿.
+Súťaží sa na Slovensku 🇸🇰, v Maďarsku 🇭🇺, v Česku 🇨🇿 a v Chorvátsku 🇭🇷.
 
 ## Letné kempy 2026 — ${camp.title}
 

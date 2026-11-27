@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-11-22",
+    "title": "XXXV. Slovakia Synchro 2026",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 2,
+      "silver": 3,
+      "bronze": 2,
+      "total": 7
+    },
+    "image": "/gallery/DgOK3eHCHjh.webp",
+    "permalink": "https://www.instagram.com/p/DgOK3eHCHjh/",
+    "title_en": "XXXV. Slovakia Synchro 2026"
+  },
+  {
+    "date": "2026-10-24",
+    "title": "Žabky na Slávii 2026",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0,
+      "total": 0
+    },
+    "image": "/gallery/De9L96YiGRw.webp",
+    "permalink": "https://www.instagram.com/p/De9L96YiGRw/",
+    "title_en": "Žabky na Slávii 2026"
+  },
+  {
+    "date": "2026-06-21",
+    "title": "Primorje Synchro Cup 2026",
+    "location": "Chorvátsko",
+    "medals": {
+      "gold": 0,
+      "silver": 0,
+      "bronze": 0,
+      "total": 0
+    },
+    "image": null,
+    "permalink": "https://www.instagram.com/reel/DZ2YexvolnE/",
+    "title_en": "Primorje Synchro Cup 2026"
+  },
+  {
+    "date": "2026-06-17",
+    "title": "Olomouc Cup 2026",
+    "location": "Česko",
+    "medals": {
+      "gold": 3,
+      "silver": 4,
+      "bronze": 0,
+      "total": 7
+    },
+    "image": "/gallery/DZtkTXvCKSk.webp",
+    "permalink": "https://www.instagram.com/p/DZtkTXvCKSk/",
+    "title_en": "Olomouc Cup 2026"
+  },
+  {
     "date": "2026-05-10",
     "title": "Majstrovstvá Slovenska & Synchrostars 2026",
     "location": "Slovensko",
@@ -114,7 +170,7 @@
   {
     "date": "2024-10-19",
     "title": "Žabky na Slavii 2024",
-    "location": "Česko",
+    "location": "Slovensko",
     "medals": {
       "gold": 0,
       "silver": 0,
