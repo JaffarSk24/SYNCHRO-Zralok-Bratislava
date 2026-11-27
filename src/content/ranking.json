@@ -1,0 +1,10 @@
+{
+  "asOf": "2026-11-22",
+  "asOfEvent": "XXXV. Slovakia Synchro 2026",
+  "source": "https://res.rgform.eu/menu.php?akcia=S&oblast=AQUA",
+  "clubs": [
+    { "name": "SYNCHRO Žralok Bratislava", "gold": 28, "silver": 36, "bronze": 25, "total": 89, "us": true },
+    { "name": "Iuventa Aquatix", "gold": 14, "silver": 23, "bronze": 43, "total": 80 },
+    { "name": "Slávia STU", "gold": 31, "silver": 21, "bronze": 23, "total": 75 }
+  ]
+}

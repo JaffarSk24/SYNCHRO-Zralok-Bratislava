@@ -1,7 +1,12 @@
 ---
-import { club, medals, t } from "../i18n";
+import { club, medals, ranking, t, LOCALE } from "../i18n";
 import Logo from "./Logo.astro";
 const ct = medals.clubTotal;
+const rk = t.hero.rank;
+const [ry, rm, rd] = ranking.asOf.split("-").map(Number);
+const asOf = LOCALE === "en"
+  ? `${rd} ${["January","February","March","April","May","June","July","August","September","October","November","December"][rm - 1]} ${ry}`
+  : `${rd}.\u00a0${rm}.\u00a0${ry}`;
 ---
 
 <section id="top" class="relative pt-[120px] pb-24 md:pt-[160px] md:pb-32">
@@ -23,6 +28,13 @@ const ct = medals.clubTotal;
         <span class="text-transparent bg-clip-text" style="background-image:linear-gradient(120deg,var(--color-cyan),var(--color-aqua))">{t.hero.l3}</span>
       </h1>
       <p class="mt-6 text-lg text-muted max-w-xl">{club.intro}</p>
+
+      <!-- club ranking among Slovak clubs (KSIS); details and method in the dialog -->
+      <div class="rank-pill mt-6">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 flex-none" aria-hidden="true"><path fill="currentColor" d="M7 3h10v2h3v3a4 4 0 0 1-4 4h-.3A5 5 0 0 1 13 14.9V17h3v2H8v-2h3v-2.1A5 5 0 0 1 8.3 12H8a4 4 0 0 1-4-4V5h3V3Zm0 4H6v1a2 2 0 0 0 1 1.7V7Zm10 0v2.7A2 2 0 0 0 18 8V7h-1ZM6 20h12v1H6z"/></svg>
+        <span class="rank-text"><span class="rank-hl font-semibold">{rk.badge}</span> <span class="text-muted">{rk.sub}</span></span>
+        <button type="button" class="rank-info" id="rank-open" aria-haspopup="dialog" aria-controls="rank-dialog" aria-label={rk.info} title={rk.info}>i</button>
+      </div>
 
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="#nabor" class="btn btn-primary">{t.hero.ctaJoin}</a>
@@ -54,6 +66,29 @@ const ct = medals.clubTotal;
     </div>
   </div>
 
+  <dialog id="rank-dialog" class="rank-dialog" aria-labelledby="rank-title">
+    <div class="p-6 md:p-7">
+      <div class="flex items-start justify-between gap-4">
+        <h2 id="rank-title" class="font-display font-bold text-xl">{rk.title}</h2>
+        <button type="button" class="rank-close" id="rank-close" aria-label={rk.close}>×</button>
+      </div>
+      <p class="mt-3 text-sm text-muted leading-relaxed">{rk.body}</p>
+      <ol class="mt-5 space-y-2">
+        {ranking.clubs.map((c, i) => (
+          <li class:list={["rank-row", { "rank-row-us": (c as any).us }]}>
+            <span class="font-display font-bold w-5">{i + 1}.</span>
+            <span class="flex-1 font-semibold">{c.name}</span>
+            <span class="text-xs text-muted hidden sm:inline">{c.gold} {rk.gold} · {c.silver} {rk.silver} · {c.bronze} {rk.bronze}</span>
+            <span class="font-display font-bold">{c.total}</span>
+          </li>
+        ))}
+      </ol>
+      <p class="mt-5 text-xs text-muted">
+        {rk.asOf} {asOf} ({rk.after} {ranking.asOfEvent}). <a href={ranking.source} target="_blank" rel="noopener" class="underline hover:text-cyan">{rk.source}</a>
+      </p>
+    </div>
+  </dialog>
+
   <!-- wave divider -->
   <div class="absolute bottom-0 inset-x-0 leading-none text-deep" aria-hidden="true">
     <svg viewBox="0 0 1440 120" preserveAspectRatio="none" class="w-full h-[60px] md:h-[90px]">
@@ -61,3 +96,49 @@ const ct = medals.clubTotal;
     </svg>
   </div>
 </section>
+
+<style>
+  .rank-pill{
+    display:inline-flex; align-items:center; gap:.6rem; max-width:100%;
+    padding:.5rem .6rem .5rem .95rem; border-radius:999px; font-size:.95rem;
+    color:var(--color-gold);
+    background:color-mix(in srgb, var(--color-gold) 7%, transparent);
+    border:1px solid color-mix(in srgb, var(--color-gold) 28%, transparent);
+  }
+  .rank-text{ min-width:0; }
+  .rank-info{ flex:none; }
+  @media (max-width: 480px){
+    .rank-pill{ border-radius:1rem; font-size:.9rem; padding:.55rem .6rem .55rem .85rem; }
+    .rank-text .text-muted{ display:block; font-size:.8rem; }
+  }
+  .rank-hl{
+    color:transparent; background-clip:text; -webkit-background-clip:text;
+    background-image:linear-gradient(100deg, var(--color-gold), #ffe9a8);
+  }
+  .rank-info{
+    width:1.45rem; height:1.45rem; border-radius:999px; display:grid; place-items:center;
+    font:600 .8rem/1 Georgia, serif; font-style:italic; color:var(--color-ink);
+    border:1px solid color-mix(in srgb, var(--color-ink) 30%, transparent); cursor:pointer;
+    transition:border-color .2s, color .2s;
+  }
+  .rank-info:hover, .rank-info:focus-visible{ color:var(--color-gold); border-color:var(--color-gold); }
+  .rank-dialog{
+    width:min(34rem, calc(100vw - 2rem)); margin:auto; padding:0; border-radius:1.25rem;
+    color:var(--color-ink); background:var(--color-deep);
+    border:1px solid color-mix(in srgb, var(--color-gold) 25%, transparent);
+    box-shadow:0 30px 80px rgba(0,0,0,.55);
+  }
+  .rank-dialog::backdrop{ background:rgba(2,8,16,.65); backdrop-filter:blur(3px); }
+  .rank-close{ font-size:1.6rem; line-height:1; color:var(--color-muted); cursor:pointer; }
+  .rank-close:hover{ color:var(--color-ink); }
+  .rank-row{ display:flex; align-items:center; gap:.75rem; padding:.6rem .85rem; border-radius:.75rem; background:color-mix(in srgb, var(--color-ink) 4%, transparent); }
+  .rank-row-us{ background:color-mix(in srgb, var(--color-gold) 10%, transparent); border:1px solid color-mix(in srgb, var(--color-gold) 30%, transparent); color:var(--color-gold); }
+</style>
+
+<script>
+  const dlg = document.getElementById("rank-dialog") as HTMLDialogElement | null;
+  document.getElementById("rank-open")?.addEventListener("click", () => dlg?.showModal());
+  document.getElementById("rank-close")?.addEventListener("click", () => dlg?.close());
+  // click on the backdrop closes the dialog
+  dlg?.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+</script>

@@ -9,6 +9,7 @@ import skCoaches from "./content/coaches.json";
 import enCoaches from "./content/en/coaches.json";
 import medalsData from "./content/medals.json";
 import galleryData from "./content/gallery.json";
+import rankingData from "./content/ranking.json";
 import competitionsRaw from "./content/competitions.json";
 import sustredeniaRaw from "./content/sustredenia.json";
 import kempyRecapRaw from "./content/kempy-recap.json";
@@ -39,6 +40,7 @@ export const events = (en ? enEvents : skEvents) as typeof skEvents;
 export const coaches = (en ? enCoaches : skCoaches) as typeof skCoaches;
 export const medals = medalsData;
 export const gallery = galleryData;
+export const ranking = rankingData;
 export const competitions = competitionsRaw.map((c: any) => ({ ...c, title: en && c.title_en ? c.title_en : c.title }));
 export const sustredenia = sustredeniaRaw.map((s: any) => ({ ...s, title: en && s.title_en ? s.title_en : s.title }));
 // Summer-camp video recap tiles ("Ako to bolo" block)
@@ -72,6 +74,13 @@ const dict = {
       l1: "Synchronizované", l2: "plávanie pre", l3: "malé deti",
       ctaJoin: "Staň sa akvabelkou", ctaAch: "Naše úspechy →",
       gold: "zlatých", silver: "strieborných", bronze: "bronzových medailí",
+      rank: {
+        badge: "Klub č.\u00a01 na Slovensku", sub: "v počte medailí", info: "Ako sa počíta poradie",
+        title: "Rebríček slovenských klubov",
+        body: "Poradie podľa počtu medailí (1. až 3. miesto), ktoré kluby získali v oficiálnych výsledkoch systému KSIS zo súťaží v synchronizovanom plávaní v rokoch 2023 až 2026. Štarty za reprezentáciu Slovenska sa nezapočítavajú.",
+        asOf: "Stav k", after: "po súťaži", source: "Zdroj: oficiálne výsledky KSIS", close: "Zavrieť",
+        medals: "medailí", gold: "zlato", silver: "striebro", bronze: "bronz",
+      },
     },
     about: {
       eyebrow: "O klube",
@@ -163,6 +172,13 @@ const dict = {
       l1: "Synchronised", l2: "swimming for", l3: "young children",
       ctaJoin: "Join the club", ctaAch: "Our achievements →",
       gold: "gold", silver: "silver", bronze: "bronze medals",
+      rank: {
+        badge: "No.\u00a01 club in Slovakia", sub: "by number of medals", info: "How the ranking is counted",
+        title: "Ranking of Slovak clubs",
+        body: "Ranked by the number of medals (1st to 3rd place) the clubs won in the official KSIS results of artistic swimming competitions from 2023 to 2026. Starts for the Slovak national team are not counted.",
+        asOf: "As of", after: "after", source: "Source: official KSIS results", close: "Close",
+        medals: "medals", gold: "gold", silver: "silver", bronze: "bronze",
+      },
     },
     about: {
       eyebrow: "About the club",
