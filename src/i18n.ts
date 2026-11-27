@@ -91,8 +91,8 @@ const dict = {
         U12: { age: "do 12 rokov", note: "mladšie žiačky" },
         U15: { age: "do 15 rokov", note: "staršie žiačky" },
       } as Record<string, { age: string; note: string }>,
-      levelIntro: "Okrem toho dievčatá získali ďalšie medaily vo výkonnostných úrovniach (Level 2/3):",
-      note: "Agregované z výsledkov uverejnených na Instagrame klubu.",
+      levelIntro: "Okrem toho dievčatá získali ďalšie medaily vo výkonnostných úrovniach (Level 1, 2 a 3):",
+      note: "Agregované z výsledkov na Instagrame klubu a z oficiálnych protokolov KSIS.",
     },
     champions: {
       eyebrow: "Majsterky Slovenska 2026",
@@ -182,8 +182,8 @@ const dict = {
         U12: { age: "under 12", note: "younger girls" },
         U15: { age: "under 15", note: "older girls" },
       } as Record<string, { age: string; note: string }>,
-      levelIntro: "In addition, the girls won more medals in performance levels (Level 2/3):",
-      note: "Aggregated from results published on the club's Instagram.",
+      levelIntro: "In addition, the girls won more medals in performance levels (Levels 1, 2 and 3):",
+      note: "Aggregated from the club's Instagram and the official KSIS result sheets.",
     },
     champions: {
       eyebrow: "Slovak Champions 2026",

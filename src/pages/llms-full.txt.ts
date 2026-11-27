@@ -68,7 +68,7 @@ The club was founded in 2004 in Bratislava. Training takes place at Plavecká Ak
 
 ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 
-## Medal tally (all seasons, source: Instagram)
+## Medal tally (all seasons, sources: the club's Instagram and official KSIS result sheets)
 
 | Category | 🥇 Gold | 🥈 Silver | 🥉 Bronze | Total |
 |----------|---------|-----------|-----------|-------|
@@ -76,7 +76,7 @@ ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 | U10 | ${g.U10.gold} | ${g.U10.silver} | ${g.U10.bronze} | ${g.U10.total} |
 | U12 | ${g.U12.gold} | ${g.U12.silver} | ${g.U12.bronze} | ${g.U12.total} |
 | U15 (Youth/Junior) | ${g.U15.gold} | ${g.U15.silver} | ${g.U15.bronze} | ${g.U15.total} |
-| Level 2/3 | ${lb.gold} | ${lb.silver} | ${lb.bronze} | ${lb.total} |
+| Level 1-3 | ${lb.gold} | ${lb.silver} | ${lb.bronze} | ${lb.total} |
 | **CLUB TOTAL** | **${ct.gold}** | **${ct.silver}** | **${ct.bronze}** | **${ct.total}** |
 
 ## Competitions (with medals)
@@ -134,7 +134,7 @@ Klub bol založený v roku 2004 v Bratislave. Tréningy prebiehajú v Plaveckej 
 
 ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 
-## Medailová bilancia (všetky sezóny, zdroj: Instagram)
+## Medailová bilancia (všetky sezóny, zdroje: Instagram klubu a oficiálne protokoly KSIS)
 
 | Kategória | 🥇 Zlato | 🥈 Striebro | 🥉 Bronz | Spolu |
 |-----------|---------|------------|---------|-------|
@@ -142,7 +142,7 @@ ${club.disciplines.map((d) => `- ${d}`).join("\n")}
 | U10 | ${g.U10.gold} | ${g.U10.silver} | ${g.U10.bronze} | ${g.U10.total} |
 | U12 | ${g.U12.gold} | ${g.U12.silver} | ${g.U12.bronze} | ${g.U12.total} |
 | U15 (Youth/Junior) | ${g.U15.gold} | ${g.U15.silver} | ${g.U15.bronze} | ${g.U15.total} |
-| Level 2/3 | ${lb.gold} | ${lb.silver} | ${lb.bronze} | ${lb.total} |
+| Level 1-3 | ${lb.gold} | ${lb.silver} | ${lb.bronze} | ${lb.total} |
 | **KLUB CELKOM** | **${ct.gold}** | **${ct.silver}** | **${ct.bronze}** | **${ct.total}** |
 
 ## Súťaže (s medailami)

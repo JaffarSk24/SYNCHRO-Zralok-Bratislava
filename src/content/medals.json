@@ -13,29 +13,29 @@
       "total": 33
     },
     "U12": {
-      "gold": 14,
-      "silver": 11,
-      "bronze": 12,
-      "total": 37
+      "gold": 15,
+      "silver": 17,
+      "bronze": 15,
+      "total": 47
     },
     "U15": {
-      "gold": 0,
-      "silver": 1,
-      "bronze": 2,
-      "total": 3
+      "gold": 1,
+      "silver": 4,
+      "bronze": 6,
+      "total": 11
     }
   },
   "levelBased": {
-    "gold": 12,
-    "silver": 7,
-    "bronze": 5,
-    "total": 24
+    "gold": 27,
+    "silver": 20,
+    "bronze": 18,
+    "total": 65
   },
   "clubTotal": {
-    "gold": 42,
-    "silver": 30,
-    "bronze": 27,
-    "total": 99
+    "gold": 59,
+    "silver": 52,
+    "bronze": 47,
+    "total": 158
   },
-  "note": "Agregované z výsledkov uverejnených na Instagrame klubu."
+  "note": "Agregované z výsledkov uverejnených na Instagrame klubu a z oficiálnych protokolov KSIS (res.rgform.eu)."
 }

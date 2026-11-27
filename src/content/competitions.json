@@ -20,8 +20,8 @@
     "medals": {
       "gold": 0,
       "silver": 0,
-      "bronze": 0,
-      "total": 0
+      "bronze": 1,
+      "total": 1
     },
     "image": "/gallery/De9L96YiGRw.webp",
     "permalink": "https://www.instagram.com/p/De9L96YiGRw/",
@@ -98,9 +98,37 @@
     "title_en": "Orca Cup 2026"
   },
   {
-    "date": "2026-01-30",
-    "title": "Naša prvá súťaž tohto roku úspešne za nami",
-    "location": null,
+    "date": "2026-03-15",
+    "title": "Majstrovstvá Slovenska Open 2026 (juniorky, seniorky)",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 3,
+      "silver": 3,
+      "bronze": 4,
+      "total": 10
+    },
+    "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=9950",
+    "title_en": "Slovak National Championships Open 2026 (youth & senior)"
+  },
+  {
+    "date": "2026-02-07",
+    "title": "Majstrovstvá SR v povinných figúrach & Goldfish 2026",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 1,
+      "bronze": 2,
+      "total": 3
+    },
+    "image": null,
+    "permalink": "https://www.instagram.com/p/DUd8xM-CObv/",
+    "title_en": "Slovak Figure Championships & Goldfish 2026"
+  },
+  {
+    "date": "2026-01-25",
+    "title": "Memoriál Míly Heršálkové 2026",
+    "location": "Česko",
     "medals": {
       "gold": 4,
       "silver": 3,
@@ -109,7 +137,35 @@
     },
     "image": "/gallery/DUJp08DiOtZ.jpg",
     "permalink": "https://www.instagram.com/p/DUJp08DiOtZ/",
-    "title_en": "Our first competition of the year"
+    "title_en": "Memorial of Míla Heršálková 2026"
+  },
+  {
+    "date": "2025-11-30",
+    "title": "XXXIV. Slovakia Synchro 2025",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 1,
+      "bronze": 1,
+      "total": 2
+    },
+    "image": null,
+    "permalink": "https://www.instagram.com/p/DRvL7B0iAGO/",
+    "title_en": "XXXIV. Slovakia Synchro 2025"
+  },
+  {
+    "date": "2025-10-25",
+    "title": "Žabky na Slávii 2025",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 3,
+      "bronze": 2,
+      "total": 5
+    },
+    "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=9206",
+    "title_en": "Žabky na Slávii 2025"
   },
   {
     "date": "2025-06-08",
@@ -154,8 +210,8 @@
     "title_en": "Hungarian National Open Championships"
   },
   {
-    "date": "2025-02-08",
-    "title": "Majstrovstvá Slovenska 2025 v povinných figúrach",
+    "date": "2025-03-30",
+    "title": "Majstrovstvá Slovenska Open 2025 (juniorky, seniorky)",
     "location": "Slovensko",
     "medals": {
       "gold": 0,
@@ -164,8 +220,36 @@
       "total": 1
     },
     "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=8205",
+    "title_en": "Slovak National Championships Open 2025 (youth & senior)"
+  },
+  {
+    "date": "2025-02-08",
+    "title": "Majstrovstvá SR v povinných figúrach & Zlatá rybka 2025",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 2,
+      "silver": 3,
+      "bronze": 1,
+      "total": 6
+    },
+    "image": null,
     "permalink": "https://www.instagram.com/p/DF0wPYeqZfh/",
-    "title_en": "Slovak Championships 2025 in compulsory figures"
+    "title_en": "Slovak Figure Championships & Zlatá rybka 2025"
+  },
+  {
+    "date": "2024-12-07",
+    "title": "Christmas Star & Memoriál Petra Pošvanca 2024",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 2,
+      "silver": 2,
+      "bronze": 2,
+      "total": 6
+    },
+    "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=7584",
+    "title_en": "Christmas Star & Peter Pošvanc Memorial 2024"
   },
   {
     "date": "2024-11-09",
@@ -186,10 +270,10 @@
     "title": "Žabky na Slavii 2024",
     "location": "Slovensko",
     "medals": {
-      "gold": 0,
-      "silver": 0,
-      "bronze": 0,
-      "total": 0
+      "gold": 1,
+      "silver": 1,
+      "bronze": 1,
+      "total": 3
     },
     "image": null,
     "permalink": "https://www.instagram.com/p/DBUPMSeo5mk/",
@@ -210,18 +294,18 @@
     "title_en": "Letní pohár města Olomouc 2024"
   },
   {
-    "date": "2024-05-15",
-    "title": "Majstrovstvá Slovenska a Synchrostars 2024",
+    "date": "2024-05-12",
+    "title": "Majstrovstvá Slovenska a Synchrostars 2024 (Strudel Open)",
     "location": "Slovensko",
     "medals": {
-      "gold": 0,
-      "silver": 0,
-      "bronze": 0,
-      "total": 0
+      "gold": 4,
+      "silver": 2,
+      "bronze": 1,
+      "total": 7
     },
     "image": null,
     "permalink": "https://www.instagram.com/p/C_qz85UI5zC/",
-    "title_en": "Slovak Championships & Synchrostars 2024"
+    "title_en": "Slovak Championships & Synchrostars 2024 (Strudel Open)"
   },
   {
     "date": "2024-04-20",
@@ -252,18 +336,18 @@
     "title_en": "Orka Synchro Cup 2024"
   },
   {
-    "date": "2024-02-15",
-    "title": "Zlatá rybka 2024",
+    "date": "2024-02-24",
+    "title": "Majstrovstvá SR v povinných figúrach & Zlatá rybka 2024",
     "location": "Slovensko",
     "medals": {
-      "gold": 0,
-      "silver": 0,
-      "bronze": 0,
-      "total": 0
+      "gold": 2,
+      "silver": 1,
+      "bronze": 4,
+      "total": 7
     },
     "image": null,
     "permalink": "https://www.instagram.com/p/C_qtAIIowQD/",
-    "title_en": "Zlatá rybka 2024"
+    "title_en": "Slovak Figure Championships & Zlatá rybka 2024"
   },
   {
     "date": "2024-01-20",
@@ -280,18 +364,32 @@
     "title_en": "Memoriál Míly Heršálkovej 2024"
   },
   {
-    "date": "2023-12-15",
+    "date": "2023-12-17",
     "title": "Vianočný kaprík a Memoriál Petra Pošvanca 2023",
     "location": "Slovensko",
     "medals": {
-      "gold": 0,
-      "silver": 0,
-      "bronze": 0,
-      "total": 0
+      "gold": 3,
+      "silver": 2,
+      "bronze": 1,
+      "total": 6
     },
     "image": null,
     "permalink": "https://www.instagram.com/p/C_qqULpIx2n/",
     "title_en": "Vianočný kaprík a Memoriál Petra Pošvanca 2023"
+  },
+  {
+    "date": "2023-12-17",
+    "title": "XXXIII. Slovakia Synchro 2023",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 2,
+      "bronze": 0,
+      "total": 2
+    },
+    "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=5871",
+    "title_en": "XXXIII. Slovakia Synchro 2023"
   },
   {
     "date": "2023-11-15",
@@ -306,5 +404,19 @@
     "image": null,
     "permalink": "https://www.instagram.com/p/C_qqRGAIjPY/",
     "title_en": "Hungarian Cup 2023"
+  },
+  {
+    "date": "2023-10-21",
+    "title": "Žabky na Slávii 2023",
+    "location": "Slovensko",
+    "medals": {
+      "gold": 0,
+      "silver": 1,
+      "bronze": 0,
+      "total": 1
+    },
+    "image": null,
+    "permalink": "https://res.rgform.eu/resultx.php?id_prop=5602",
+    "title_en": "Žabky na Slávii 2023"
   }
 ]
