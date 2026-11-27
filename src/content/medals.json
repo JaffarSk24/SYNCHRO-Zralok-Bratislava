@@ -8,15 +8,15 @@
     },
     "U10": {
       "gold": 15,
-      "silver": 10,
+      "silver": 11,
       "bronze": 7,
-      "total": 32
+      "total": 33
     },
     "U12": {
       "gold": 14,
-      "silver": 10,
+      "silver": 11,
       "bronze": 12,
-      "total": 36
+      "total": 37
     },
     "U15": {
       "gold": 0,
@@ -33,9 +33,9 @@
   },
   "clubTotal": {
     "gold": 42,
-    "silver": 28,
+    "silver": 30,
     "bronze": 27,
-    "total": 97
+    "total": 99
   },
   "note": "Agregované z výsledkov uverejnených na Instagrame klubu."
 }
