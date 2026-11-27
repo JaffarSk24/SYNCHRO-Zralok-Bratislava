@@ -37,5 +37,25 @@
     "bronze": 47,
     "total": 158
   },
-  "note": "Agregované z výsledkov uverejnených na Instagrame klubu a z oficiálnych protokolov KSIS (res.rgform.eu)."
+  "note": "Agregované z výsledkov uverejnených na Instagrame klubu a z oficiálnych protokolov KSIS (res.rgform.eu).",
+  "levels": {
+    "L1": {
+      "gold": 1,
+      "silver": 1,
+      "bronze": 3,
+      "total": 5
+    },
+    "L2": {
+      "gold": 5,
+      "silver": 3,
+      "bronze": 4,
+      "total": 12
+    },
+    "L3": {
+      "gold": 21,
+      "silver": 16,
+      "bronze": 11,
+      "total": 48
+    }
+  }
 }

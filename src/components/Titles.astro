@@ -1,11 +1,13 @@
 ---
 import { medals, t } from "../i18n";
-const order = ["U8", "U10", "U12", "U15", "LEVEL"] as const;
+const order = ["U8", "U10", "U12", "U15"] as const;
 const groupMeta = t.titles.groupMeta;
 const ct = medals.clubTotal;
 type Tally = { gold: number; silver: number; bronze: number; total: number };
-// performance levels get their own card, so the cards add up to the club total
-const groups = { ...(medals.groups as Record<string, Tally>), LEVEL: medals.levelBased as Tally };
+const groups = medals.groups as Record<string, Tally>;
+// performance levels: one horizontal strip each under the age cards, so everything adds up to the club total
+const levels = (medals as any).levels as Record<"L1" | "L2" | "L3", Tally>;
+const levelKeys = ["L1", "L2", "L3"] as const;
 
 const medalRows = (g: Tally) => [
   { kind: "gold", label: t.medalWords.gold, n: g.gold, cls: "text-gold", grad: "linear-gradient(135deg,#fde68a,#d4a017)" },
@@ -44,15 +46,15 @@ const medalRows = (g: Tally) => [
     </div>
 
     <!-- group cards -->
-    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
       {order.map((key, index) => {
         const g = groups[key];
         return (
           <div class="card p-6 relative overflow-hidden group" data-reveal style={`animation-delay: ${index * 100}ms`}>
-            <div class="absolute -top-8 -right-6 font-display font-bold text-[5.5rem] leading-none text-white/[0.04] select-none">{groupMeta[key].label ?? key}</div>
+            <div class="absolute -top-8 -right-6 font-display font-bold text-[5.5rem] leading-none text-white/[0.04] select-none">{key}</div>
             <div class="relative">
               <div class="flex items-baseline gap-2">
-                <span class="font-display font-bold text-2xl text-cyan">{groupMeta[key].label ?? key}</span>
+                <span class="font-display font-bold text-2xl text-cyan">{key}</span>
                 <span class="text-xs text-muted">{groupMeta[key].age}</span>
               </div>
               <div class="text-xs text-muted/80">{groupMeta[key].note}</div>
@@ -78,6 +80,37 @@ const medalRows = (g: Tally) => [
           </div>
         );
       })}
+    </div>
+
+    <!-- performance levels -->
+    <div class="mt-8" data-reveal>
+      <div class="text-sm text-muted uppercase tracking-widest">{t.titles.levelsHeading}</div>
+      <div class="mt-3 space-y-3">
+        {levelKeys.map((lk) => {
+          const g = levels[lk];
+          return (
+            <div class="card px-5 py-4 md:px-6 flex flex-wrap items-center gap-x-8 gap-y-3">
+              <div class="flex items-baseline gap-2 min-w-[9.5rem]">
+                <span class="font-display font-bold text-xl text-cyan">Level {lk.slice(1)}</span>
+                <span class="text-xs text-muted">{t.titles.levelNote}</span>
+              </div>
+              <div class="flex items-center gap-5 md:gap-8">
+                {medalRows(g).map((m) => (
+                  <div class="flex items-center gap-2" title={m.label}>
+                    <span class="w-5 h-5 rounded-full" style={`background:${m.grad}`}></span>
+                    <span class={`font-display font-bold text-lg ${m.cls}`}>{m.n}</span>
+                    <span class="text-sm text-muted hidden sm:inline">{m.label}</span>
+                  </div>
+                ))}
+              </div>
+              <div class="ml-auto flex items-center gap-3">
+                <span class="text-xs uppercase tracking-wider text-muted">{t.titles.total}</span>
+                <span class="font-display font-bold text-lg">{g.total}</span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
     </div>
 
     <p class="mt-6 text-xs text-muted/70 max-w-2xl" data-reveal>
