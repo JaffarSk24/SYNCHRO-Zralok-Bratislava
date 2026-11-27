@@ -83,15 +83,15 @@ const dict = {
     },
     titles: {
       eyebrow: "Naše tituly", h2: "Medailová bilancia podľa kategórií",
-      intro: "Prehľad medailí, ktoré naše dievčatá vybojovali na domácich aj medzinárodných súťažiach – rozdelený podľa vekových kategórií.",
+      intro: "Prehľad medailí, ktoré naše dievčatá vybojovali na domácich aj medzinárodných súťažiach – rozdelený podľa vekových kategórií a výkonnostných úrovní.",
       clubTotal: "Spolu pre klub", medals: "medailí", total: "Spolu",
       groupMeta: {
         U8: { age: "do 8 rokov", note: "dievčatá do 8 rokov" },
         U10: { age: "do 10 rokov", note: "dievčatá do 10 rokov" },
         U12: { age: "do 12 rokov", note: "mladšie žiačky" },
         U15: { age: "do 15 rokov", note: "staršie žiačky" },
-      } as Record<string, { age: string; note: string }>,
-      levelIntro: "Okrem toho dievčatá získali ďalšie medaily vo výkonnostných úrovniach (Level 1, 2 a 3):",
+        LEVEL: { label: "Level", age: "1, 2 a 3", note: "výkonnostné úrovne" },
+      } as Record<string, { age: string; note: string; label?: string }>,
       note: "Agregované z výsledkov na Instagrame klubu a z oficiálnych protokolov KSIS.",
     },
     champions: {
@@ -174,15 +174,15 @@ const dict = {
     },
     titles: {
       eyebrow: "Achievements", h2: "Medal tally by category",
-      intro: "An overview of the medals our girls have won at home and at international competitions – broken down by age category.",
+      intro: "An overview of the medals our girls have won at home and at international competitions – broken down by age category and performance level.",
       clubTotal: "Club total", medals: "medals", total: "Total",
       groupMeta: {
         U8: { age: "under 8", note: "girls under 8" },
         U10: { age: "under 10", note: "girls under 10" },
         U12: { age: "under 12", note: "younger girls" },
         U15: { age: "under 15", note: "older girls" },
-      } as Record<string, { age: string; note: string }>,
-      levelIntro: "In addition, the girls won more medals in performance levels (Levels 1, 2 and 3):",
+        LEVEL: { label: "Level", age: "1, 2 and 3", note: "performance levels" },
+      } as Record<string, { age: string; note: string; label?: string }>,
       note: "Aggregated from the club's Instagram and the official KSIS result sheets.",
     },
     champions: {
